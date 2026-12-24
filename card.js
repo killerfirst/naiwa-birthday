@@ -8,6 +8,26 @@ let musicWanted = false, muted = false, playing = false, frameId;
 song.volume = .48;
 video.volume = .78;
 
+const code = byId('code');
+code.oninput = () => {
+  code.removeAttribute('aria-invalid');
+  byId('error').textContent = '';
+};
+byId('unlock').onsubmit = event => {
+  event.preventDefault();
+  if (code.value !== '1224') {
+    code.setAttribute('aria-invalid', 'true');
+    byId('error').textContent = '密码不对，再试一次吧';
+    code.focus();
+    code.select();
+    return;
+  }
+  code.value = '';
+  byId('entry').hidden = true;
+  card.hidden = false;
+  byId('open').focus({preventScroll:true});
+};
+
 function syncSound() {
   video.muted = muted;
   if (playing || !musicWanted || muted) song.pause();

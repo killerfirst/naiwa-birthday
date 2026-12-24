@@ -11,11 +11,21 @@
   <meta property="og:image" content="https://killerfirst.github.io/naiwa-birthday/assets/naiwa.webp">
   <link rel="icon" href="./assets/naiwa.webp">
   <link rel="preload" href="./assets/wenkai.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./card.css">
-  <script src="./card.js" defer></script>
+  <link rel="stylesheet" href="./card.css?v=2">
+  <script src="./card.js?v=2" defer></script>
 </head>
 <body>
-  <main id="card">
+  <div id="entry">
+    <form id="unlock" autocomplete="off">
+      <span class="tape" aria-hidden="true"></span>
+      <label for="code">请输入密码<img src="./assets/heart.webp" alt=""></label>
+      <input id="code" type="password" inputmode="numeric" enterkeyhint="go"
+             maxlength="4" aria-describedby="error" autocomplete="off" required>
+      <p id="error" role="alert"></p>
+      <button type="submit" class="pill">进入</button>
+    </form>
+  </div>
+  <main id="card" hidden>
     <div class="party" aria-hidden="true">
       <img class="balloon love" alt="" src="./assets/love.webp">
       <img class="balloon star" alt="" src="./assets/star.webp">
