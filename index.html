@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>生日快乐！奶蛙给你留了颗草莓 🍓</title>
+  <meta name="description" content="奶蛙端着蛋糕站了好久。戳戳它，再拆开这张生日贺卡吧。">
+  <meta name="theme-color" content="#ffefbc">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="生日快乐！奶蛙给你留了颗草莓 🍓">
+  <meta property="og:image" content="https://killerfirst.github.io/naiwa-birthday/assets/naiwa.webp">
+  <link rel="icon" href="./assets/naiwa.webp">
+  <link rel="preload" href="./assets/wenkai.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./card.css">
+  <script src="./card.js" defer></script>
+</head>
+<body>
+  <main id="card">
+    <div class="party" aria-hidden="true">
+      <img class="balloon love" alt="" src="./assets/love.webp">
+      <img class="balloon star" alt="" src="./assets/star.webp">
+      <img class="ribbon r1" alt="" src="./assets/red.webp">
+      <img class="ribbon r2" alt="" src="./assets/blue.webp">
+      <img class="ribbon r3" alt="" src="./assets/red.webp">
+      <img class="ribbon r4" alt="" src="./assets/blue.webp">
+      <img class="spark s1" alt="" src="./assets/shine.webp">
+      <img class="spark s2" alt="" src="./assets/shine.webp">
+      <img class="spark s3" alt="" src="./assets/shine.webp">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <button class="circle" id="sound" aria-pressed="false" aria-label="播放音乐">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M10 7Q10 5 12 4.7L26 2q2-.4 2 2v18c0 5.5-10 7.2-10 1.4 0-3 3.8-4.9 7-4.2V8L13 10.4V25c0 5.6-10.4 7.1-10.4 1.5 0-3.3 4.5-5.2 7.4-4.3Z"/>
+      </svg>
+    </button>
+    <section id="cover">
+      <h1><img src="./assets/birthday.webp" alt="Happy Birthday 生日快乐！" fetchpriority="high"></h1>
+      <div class="mascot">
+        <span class="rays left" aria-hidden="true"></span>
+        <span class="rays right" aria-hidden="true"></span>
+        <img class="heart" alt="" src="./assets/heart.webp">
+        <button id="frog" aria-label="戳奶蛙，播放大笑原声和动作" aria-pressed="false">
+          <img class="cake" src="./assets/naiwa.webp" alt="戴生日帽、捧着草莓蛋糕的奶蛙" fetchpriority="high">
+          <span class="glow"></span>
+          <canvas width="450" height="600" id="laugh" hidden></canvas>
+          <span class="hint">戳我</span>
+        </button>
+      </div>
+      <button id="open" class="pill">
+        <svg aria-hidden="true" viewBox="0 0 48 36" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="2" y="3" width="44" height="30" rx="5"/><path d="m4 7 11 8M44 7 33 15"/>
+          <path fill="currentColor" stroke="none" d="M24 25C21 22 13 17 17 12.5C19 10 22 11 24 13.5C26 11 29 10 31 12.5C35 17 27 22 24 25"/>
+        </svg>拆开贺卡
+      </button>
+    </section>
+    <section id="letter" aria-labelledby="salute" hidden>
+      <div class="paper">
+        <div class="tape"></div>
+        <button id="close" class="circle" aria-label="收起贺卡">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7 25 25M7 25 25 7" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>
+        </button>
+        <img class="corner" src="./assets/naiwa.webp" alt="">
+        <h2 id="salute">给今天的寿星<img src="./assets/heart.webp" alt=""></h2>
+        <div class="message">
+          <p>奶蛙端着蛋糕站了好久，<br>我问它，怎么还不吃？<br>它说，最好吃的那颗草莓，<br>得留给你。</p>
+          <p>新的一岁，愿你常常笑到捧肚子，<br>也总有人把最好的那一口留给你。</p>
+          <p>生日快乐，我的好朋友！</p>
+        </div>
+        <button class="pill" id="again">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m3 37 9-24 15 15ZM9 21l10 10M6 29l5 5M21 15q6-2 5-8t6-5M27 20q6-5 10-1M17 8l-1-4M32 12l3-3M7 7l2 2"/>
+          </svg>再放一次礼花
+        </button>
+      </div>
+    </section>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <video src="./assets/laugh.mp4" id="clip" playsinline webkit-playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video>
+    <audio id="song" preload="metadata" src="./assets/party.mp3" loop></audio>
+  </main>
+</body>
+</html>
