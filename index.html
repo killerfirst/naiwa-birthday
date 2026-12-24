@@ -11,7 +11,7 @@
   <meta property="og:image" content="https://killerfirst.github.io/naiwa-birthday/assets/naiwa.webp">
   <link rel="icon" href="./assets/naiwa.webp">
   <link rel="preload" href="./assets/wenkai.woff2?v=3" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./card.css?v=4">
+  <link rel="stylesheet" href="./card.css?v=5">
   <script src="./card.js?v=2" defer></script>
 </head>
 <body>
@@ -69,8 +69,19 @@
         <button id="close" class="circle" aria-label="收起贺卡">
           <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7 25 25M7 25 25 7" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>
         </button>
-        <img class="corner" src="./assets/naiwa.webp" alt="">
-        <h2 id="salute">给今天的寿星<img src="./assets/heart.webp" alt=""></h2>
+        <h2 id="salute">
+          <span class="greeting">给今天的寿星</span>
+          <svg class="to" role="img" viewBox="0 0 88 68" fill="currentColor">
+            <title>to</title>
+            <path d="M41 4c3-3 8-1 6 4C39 23 23 46 24 54c1 9 17-6 23-14l3 2C41 55 31 64 23 63 7 62 21 35 41 4Z"/>
+            <path d="M4 29C13 23 41 18 57 19c5 0 5 3 0 3C37 24 17 30 7 34c-4 2-7-2-3-5ZM62 26C47 27 33 57 46 61c10 4 26-16 24-29-1-10-13-8-14 1-2 12 16 14 29 2l-1-3c-11 8-24 10-23 2 0-5 6-6 5 1-2 12-16 26-17 18-1-5 6-18 14-23Z"/>
+          </svg>
+          <span class="portrait">
+            <img class="avatar" src="./assets/avatar.jpg" width="1280" height="1280" alt="寿星的头像">
+            <img class="doodle" src="./assets/heart.webp" alt="">
+            <img class="corner" src="./assets/naiwa.webp" alt="">
+          </span>
+        </h2>
         <div class="message">
           <p>希望新的一岁，<br>烦恼少一点，快乐多一点，<br>想做的事情都能顺顺利利。</p>
           <p>祝生日快乐，也祝平安夜快乐！</p>
